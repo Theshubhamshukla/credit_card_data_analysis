@@ -61,7 +61,7 @@ jobs:
       # Upload PySpark Job to GCS
       - name: Upload Spark Job to GCS
         run: |
-          gsutil cp spark_job.py gs://credit-card-data-analysis/spark_job/
+          gsutil cp spark_job.py gs://credit_card_data_analysis_18_12_26/spark_job/
 
       # Upload Airflow DAG to Composer
       - name: Upload Airflow DAG to Composer
